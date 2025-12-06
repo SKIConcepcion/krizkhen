@@ -1,0 +1,32 @@
+@font-face {
+  font-family: "TitleFont";
+  src: url("./assets/fonts/Momo.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "DefaultFont";
+  src: url("./assets/fonts/Poppins-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  margin: 0;
+  font-family: "DefaultFont", sans-serif !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.custom-font {
+  font-family: "TitleFont", sans-serif;
+}
+
+.custom-btn {
+  border-radius: 8px !important; 
+  font-family: "TitleFont", sans-serif;
+}
+
+
+
